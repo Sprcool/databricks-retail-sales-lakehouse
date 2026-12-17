@@ -1,0 +1,4 @@
+{
+  "extraPaths": ["src"],
+  "ignore": ["src/notebooks"]
+}
