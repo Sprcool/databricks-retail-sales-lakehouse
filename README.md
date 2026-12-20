@@ -1,6 +1,6 @@
 # Retail Sales Lakehouse
 
-![ci](https://github.com/<your-github-username>/retail-lakehouse/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/Sprcool/retail-lakehouse/actions/workflows/ci.yml/badge.svg)
 
 > **Self-built practice project.** The retailer, the data and every metric are simulated. The goal is to practise
 > enterprise-style data engineering on Databricks: a reliable daily batch pipeline with tests, CI, quality checks
@@ -49,7 +49,7 @@ Planned, not built yet: Databricks Asset Bundles, and an Azure deployment (ADLS 
 
 ## Status
 
-- [ ] Day 1: repo skeleton, CI, workspace setup, `COPY INTO` smoke test
+- [x] Day 1: repo skeleton, CI, workspace setup, `COPY INTO` smoke test
 - [ ] Day 2: data generator and control totals
 - [ ] Day 3: store and product masters, Bronze ingestion
 - [ ] Day 4: Silver (rules, quarantine, deduplication, `MERGE`)
